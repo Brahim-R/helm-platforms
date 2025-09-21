@@ -1,0 +1,6 @@
+image:
+  repository: brahimr/website
+  tag: "latest"   # gets overridden per env
+service:
+  type: LoadBalancer
+  port: 80

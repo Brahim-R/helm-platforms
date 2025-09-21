@@ -1,0 +1,7 @@
+namespace: staging
+image:
+  repository: brahimr/website
+  tag: "staging"
+service:
+  type: LoadBalancer
+  port: 80

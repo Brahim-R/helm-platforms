@@ -1,0 +1,7 @@
+namespace: dev
+image:
+  repository: brahimr/website
+  tag: "dev"
+service:
+  type: LoadBalancer
+  port: 80

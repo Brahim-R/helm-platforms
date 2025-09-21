@@ -1,0 +1,7 @@
+namespace: qa
+image:
+  repository: brahimr/website
+  tag: "qa"
+service:
+  type: LoadBalancer
+  port: 80

@@ -1,0 +1,7 @@
+namespace: prod
+image:
+  repository: brahimr/website
+  tag: "prod"
+service:
+  type: LoadBalancer
+  port: 80
